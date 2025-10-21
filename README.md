@@ -13,3 +13,11 @@ How to publish:
   # Optional: gh repo create Fountain-Coach/AudioTalk-LegacyDocs --public --source . --push
   # Or set remote manually and push
 
+
+## Cross-Links
+- Canonical engineering docs and API: https://github.com/Fountain-Coach/AudioTalk
+- Engraving audit: https://github.com/Fountain-Coach/Engraving/blob/main/AUDIT.md
+- Engraving scoreboard: https://github.com/Fountain-Coach/Engraving/blob/main/SCOREBOARD.md
+- ScoreKit README (renderer/model): https://github.com/Fountain-Coach/ScoreKit#readme
+
+This repository holds archival PDFs and narrative documents. Current specs live in the monorepo.
